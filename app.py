@@ -8,11 +8,7 @@ import pandas as pd
 import cohere
 
 
-COHERE_API_KEY = "lwGllL31vHMufvfWGtcZMTRBBUwHc7gktwCMLu3O"
 
-
-#use the below key if the  "lwGllL31vHMufvfWGtcZMTRBBUwHc7gktwCMLu3O" key is not working
-# COHERE_API_KEY="5yhfwA8RnJhtc0MNNNhZDKYFUVsD9qcwgYdlqDoP" 
 co = cohere.Client(COHERE_API_KEY)
 
 
@@ -65,7 +61,7 @@ def resumes_details(resume):
 
    Example Input 1:
     KRANTHI KUMAR DANDE
-    phone+91-8978706271 | pekranthikeyadande@gmail.com /linkedinLinkedIn /githubGitHub /
+    phone+91-8978676445678271 | pekranthikeyadande@gmail.com /linkedinLinkedIn /githubGitHub /
     Education
     Chaitanya Bharathi Institute of Technology Nov. 2022 – Jun. 2025
     Bachelor of Engineering in Information Technology GPA: 8.0/10.0
@@ -77,7 +73,7 @@ def resumes_details(resume):
     Example Output 1:
     {{
         "Full Name": "Kranthi Kumar Dande",
-        "Contact Number": "+91-8978706271",
+        "Contact Number": "+91-8978567706271",
         "Email Address": "kranthikeyadande@gmail.com",
          "Shortlist Further": "(Yes if Gen AI Experience Score or  AI/ML Experience Score is 3 and have relevant projects or internships else No)",
         "Role Match": "(Based on proejcts and internships and work experience and skills match the role to Data Scientist, Machine Learning Engineer, Business Analyst, Data Analyst, Data Engineer)",
@@ -96,7 +92,7 @@ def resumes_details(resume):
     }}
 
     Example Input 2:
-    Amit Mishra ♂phone+91-9140459357
+    Amit Mishra ♂phone+91-914045456789357
     Data Scientist & Machine Learning Engineer /envel⌢peamitmishra4447@gmail.com
     National Institute of Technology, Raipur /githubGitHub
     Roll No.: 22117014 /linkedinLinkedIn
